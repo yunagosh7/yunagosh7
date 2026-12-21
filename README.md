@@ -2,7 +2,7 @@
 
 **Full-Stack Developer with ~4 years of experience shipping applications for U.S. clients.**
 
-> I build for U.S. fintech and accounting-software teams. I moved a fintech's marketing sites from WordPress to Next.js and Contentful, finishing the scope in 7-8 months of a 12-month contract. I shipped an iOS app that monitors industrial refrigerators over MQTT. I write the Playwright tests that protect critical paths and automate defect regressions with Claude Code and MCP.
+I build for U.S. fintech and accounting-software teams. I moved a fintech's marketing sites from WordPress to Next.js and Contentful, finishing the scope in 7-8 months of a 12-month contract. I shipped an iOS app that monitors industrial refrigerators over MQTT. I write the Playwright tests that protect critical paths and automate defect regressions with Claude Code and MCP.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
